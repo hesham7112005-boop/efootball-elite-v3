@@ -1,17 +1,16 @@
 // Efootball Elite - app shell cache. Bump VERSION to ship a new build.
-const VERSION = 'ee3-2';
+const VERSION = 'ee3-3';
 const SHELL = [
   './',
   'index.html',
   'manifest.webmanifest',
-  'assets/css/app.css',
-  'assets/js/app.js',
-  'assets/js/api.js',
-  'assets/js/auth.js',
-  'assets/js/data.js',
-  'assets/js/util.js',
-  'assets/js/data/media-core.js',
-  'assets/js/views/home.js'
+  'app.css',
+  'app.js',
+  'util.js',
+  'api.js',
+  'auth.js',
+  'data.js',
+  'media-core.js'
 ];
 const IMG_CACHE = VERSION + '-img';
 const MAX_IMG = 220;
