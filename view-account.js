@@ -34,7 +34,7 @@ export async function render(root) {
           <div><b>داخل كمنظّم</b><br><small>${esc(s.email)}</small></div>
           <button class="btn ghost small" id="out" type="button">خروج</button>
         </div>
-        <p style="margin-bottom:0"><small>لوحة الإدارة (اعتماد النتايج ورفع صور اللاعبين) بتتبني على نفس الدخول ده في الخطوة الجاية.</small></p>
+        <p style="margin-bottom:0"><a class="btn small" href="#/admin" style="display:inline-block">لوحة الإدارة</a></p>
       </div>`);
     q('#out', root).onclick = () => { auth.signOut(); render(root); };
     return;
