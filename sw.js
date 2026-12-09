@@ -1,5 +1,5 @@
 // Efootball Elite - app shell cache. Bump VERSION to ship a new build.
-const VERSION = 'ee3-4';
+const VERSION = 'ee3-5';
 const SHELL = [
   './',
   'index.html',
