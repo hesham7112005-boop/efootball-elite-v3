@@ -8,7 +8,8 @@ const ROUTES = {
   champions: () => import('./view-champions.js'),
   dev: () => import('./view-dev.js'),
   rules: () => import('./view-rules.js'),
-  account: () => import('./view-account.js')
+  account: () => import('./view-account.js'),
+  admin: () => import('./view-admin.js')
 };
 
 const NAV = [
